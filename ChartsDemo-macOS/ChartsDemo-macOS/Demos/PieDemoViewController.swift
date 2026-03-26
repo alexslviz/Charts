@@ -6,11 +6,11 @@
 //  A port of MPAndroidChart for iOS
 //  Licensed under Apache License 2.0
 //
-//  https://github.com/danielgindi/ios-charts
+//  https://github.com/ChartsOrg/Charts
 
 import Foundation
 import Cocoa
-import Charts
+import DGCharts
 
 open class PieDemoViewController: NSViewController
 {

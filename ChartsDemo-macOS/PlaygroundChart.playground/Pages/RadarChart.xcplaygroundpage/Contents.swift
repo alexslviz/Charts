@@ -6,7 +6,7 @@
 //  A port of MPAndroidChart for iOS
 //  Licensed under Apache License 2.0
 //
-//  https://github.com/danielgindi/ios-charts
+//  https://github.com/ChartsOrg/Charts
 /*:
  ****
  [Menu](Menu)
@@ -17,7 +17,7 @@
 
 //: # Radar Chart
 import Cocoa
-import Charts
+import DGCharts
 import PlaygroundSupport
 
 let r = CGRect(x: 0, y: 0, width: 600, height: 600)
